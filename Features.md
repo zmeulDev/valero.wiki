@@ -12,6 +12,8 @@ Valero comes packed with powerful features for managing and publishing articles.
 - Category organization
 
 ### Article Features
+- **Article Playlists** - Group articles into ordered series (e.g., "Part 1 of 5")
+- **Sequential Navigation** - "Next/Previous" article links with context
 - **Cover Images** - Designate cover images with validation
 - **Image Galleries** - Multiple images per article (up to 5120x5120px)
 - **Reading Time** - Automatic calculation
@@ -20,8 +22,13 @@ Valero comes packed with powerful features for managing and publishing articles.
 - **Preview System** - Preview scheduled articles before publishing
 
 ### SEO Management
+- **Google Standards Compliant**:
+  - `BlogPosting` Schema for semantic accuracy
+  - Automated `FAQPage` Schema generation from content
+  - Google Discover optimized with high-res image previews
+  - Google News ready
 - Dynamic meta tags configuration
-- Open Graph tags
+- Open Graph tags with automated image handling
 - Custom keywords per article
 - SEO validation and metrics
 - Social media card previews
