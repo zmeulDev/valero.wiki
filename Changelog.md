@@ -12,7 +12,22 @@ All notable changes to Valero will be documented in this file.
 - WebP image conversion
 - CDN integration
 
-## [0.42293] - December 2025
+## [0.5] - January 2026
+
+### Added
+- ✨ **Scheduled Articles Dashboard** - Comprehensive view with paginate list and interactive calendar widget.
+- ✨ **Advanced Filtering** - Search and Category filtering for scheduled content.
+- ✨ **Modern Article Preview** - Redesigned preview with `rounded-lg` UI and "Scheduled" status badge.
+- ✨ **Device Preview Toggle** - Switch between Desktop, Tablet, and Mobile views in preview mode.
+- ✨ **Unified Gallery Modal** - Aligned admin preview gallery with frontend component (Zoom, Swipe, Fullscreen).
+
+### Changed
+- 🎨 **Scheduled Articles UI** - Modernized table layout with cover images and badges.
+
+### Fixed
+- 🐛 **Preview Responsiveness** - Fixed layout issues in preview mode.
+
+## [Unreleased]
 
 ### Added
 - ✨ **Bookmarking System** - Complete bookmark management with categories, search, and article integration
@@ -22,6 +37,9 @@ All notable changes to Valero will be documented in this file.
 - ✨ **JavaScript Refactoring** - Centralized admin and frontend JavaScript files
 - ✨ **Enhanced External Links UI** - Platform-specific cards for YouTube, Instagram, and Local Store links
 - ✨ **Bookmarks Pagination** - Efficient pagination for bookmarks library in article options tab
+- ✨ **Dynamic Admin Filtering** - AJAX-based filtering for Dashboard and Articles Index (no page reloads)
+- ✨ **WebP Optimization** - Automatic conversion of all images to WebP format for performance
+- ✨ **Component Architecture** - Refactored partial views into reusable Blade Components
 
 ### Changed
 - 🎨 **Bookmarks Index UI** - Redesigned with modern card-based layout (10 items per page)
