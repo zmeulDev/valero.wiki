@@ -20,6 +20,33 @@ chown -R www-data:www-data storage bootstrap/cache
 sudo chown -R $USER:www-data storage bootstrap/cache
 ```
 
+#### Full Permission Reset
+
+**Problem:** Persistent permission issues or incorrect ownership on a Linux server.
+
+**Solution:**
+Run the following commands to reset permissions (replace `app_user` with your system user and `example.com` with your website domain):
+
+```bash
+# Set owner to app_user and group to www-data
+sudo chown -R app_user:www-data /var/www/example.com
+
+# Set directory permissions to 775
+sudo find /var/www/example.com -type d -exec chmod 775 {} \;
+
+# Set file permissions to 664
+sudo find /var/www/example.com -type f -exec chmod 664 {} \;
+
+# Allow read/write/execute for owner and group on storage
+sudo chmod -R ug+rwx /var/www/example.com/storage
+
+# Allow read/write/execute for owner and group on bootstrap/cache
+sudo chmod -R ug+rwx /var/www/example.com/bootstrap/cache
+
+cd /var/www/example.com
+php artisan optimize:clear
+```
+
 #### Composer Install Fails
 
 **Problem:** `composer install` fails with memory or dependency errors.
